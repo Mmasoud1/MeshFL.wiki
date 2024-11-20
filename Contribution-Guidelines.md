@@ -35,8 +35,8 @@ We also request that significant contributions to derivative works be recognized
 
 > **Note:** Please don't file an issue to ask a question. You'll get faster results by using the resources below.
 
-* [Brainchop Discussions Board](https://github.com/Mmasoud1/MeshFL/discussions)
-* [Brainchop Q&A](https://github.com/Mmasoud1/MeshFL/discussions/categories/q-a)
+* [MeshFL Discussions Board](https://github.com/Mmasoud1/MeshFL/discussions)
+* [MeshFL Q&A](https://github.com/Mmasoud1/MeshFL/discussions/categories/q-a)
 
 
 
