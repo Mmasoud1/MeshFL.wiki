@@ -49,3 +49,24 @@ export NVFLARE_POC_WORKSPACE=[path to this dir]/poc-workspace/
 ```
 nvflare simulator -c site1,site2 ./jobs/job
 ```
+<br>
+<br>
+<br>
+<br>
+
+### Optional
+To create Python environment and install above packages with it: 
+```
+$ which python3
+/sysapps/ubuntu-applications/python/Python-3.9.9/Build/bin/python3
+
+# create a virtual environment
+$ mkdir -p /data/users*/<your directory>/<name of env>
+$ python -m <name of env> /data/users*/<your directory>/<name of env>
+
+# activate the environment
+$ source /data/users*/<your directory>/<name of env>/venv/bin/activate
+
+# run Python
+$ python --version
+```
