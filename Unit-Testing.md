@@ -1,0 +1,46 @@
+MeshFL includes a suite of unit tests to ensure the code remains stable. We use pytest as the main testing framework.
+
+### Installation:
+
+``` 
+pip install pytest
+```
+
+### Running Tests:
+1. Navigate to the project’s root directory:
+``` 
+cd /path/to/MeshFL
+``` 
+2. Run pytest:
+
+``` 
+
+pytest
+``` 
+This command automatically run all test files (e.g., test_*.py) in the tests folder.
+
+
+3. Check if all tests pass, for example:
+``` 
+============================= test session starts ==============================
+platform linux -- Python 3.8.8, pytest-6.2.4, py-1.10.0, pluggy-0.13.1
+rootdir:/MeshFL
+plugins: anyio-2.2.0
+collected 5 items                                                              
+
+tests/test_dice.py .....                                                 [100%]
+
+============================== 5 passed in 2.74s ===============================
+``` 
+
+
+### Optional - Test Coverage
+
+To see coverage reports, install the [coverage](https://pypi.org/project/coverage/) package and run:
+
+
+``` 
+coverage run -m pytest
+coverage report -m
+``` 
+
