@@ -64,7 +64,6 @@ We testing here for Python (v3.8), caching also can be used to speedup the testi
 
 Below is a run showing that all tests passed successfully (screenshot from the GitHub Actions log):
 
-![Screenshot 2025-02-10 at 05-08-03 Add testing file · Mmasoud1_MeshFL@48d4c94](https://github.com/user-attachments/assets/da3d66d3-f320-42c3-bec4-366055eb2561)
-
+![Screenshot 2025-02-10 at 16-25-19 Add testing file · Mmasoud1_MeshFL@3f9a6e2](https://github.com/user-attachments/assets/3fb55475-8d3c-4614-afad-106b73b7c9e7)
 
 To view the full Actions history, visit our [Actions tab](https://github.com/Mmasoud1/MeshFL/actions/runs/13238313243/job/36947865808).
