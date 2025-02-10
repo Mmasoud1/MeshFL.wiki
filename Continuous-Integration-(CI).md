@@ -1,5 +1,28 @@
 We use [GitHub Actions](https://github.com/features/actions) to automatically run our tests whenever code is pushed to the repository or a Pull Request is opened. This ensures that the codebase remains stable and that new contributions meet our quality standards before being merged.
 
+``` 
+MeshFL/
+  ├─ app/
+  │   └─ code/
+  │       └─ executor/
+  │           ├─ meshnet_executor.py
+  │           ├─ meshnet.py
+  │           ├─ loader.py
+  │           ├─ dist.py
+  │           ├─ dice.py
+  │           └─ paths.py
+  ├─ tests/
+  │   ├─ test_meshnet_executor.py
+  │   ├─ test_meshnet.py
+  │   ├─ test_loader.py
+  │   ├─ test_dist.py
+  │   ├─ test_dice.py
+  │   └─ test_paths.py
+  ├─ requirements.txt
+  └─ ...
+
+``` 
+
 ###  Workflow Configuration
 Below is a snippet of our pytest.yml workflow file located in .github/workflows/pytest.yml within the repository:
 
