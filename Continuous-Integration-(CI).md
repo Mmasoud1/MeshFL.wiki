@@ -18,6 +18,9 @@ MeshFL/
   │   ├─ test_dist.py
   │   ├─ test_dice.py
   │   └─ test_paths.py
+  │   └─ test_gradient_aggregation_workflow.py
+  │   └─ test_gradient_aggregator.py
+  |   
   ├─ requirements.txt
   └─ ...
 
