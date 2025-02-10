@@ -47,3 +47,14 @@ coverage run -m pytest
 coverage report -m
 ``` 
 
+That will show report like this example:
+
+``` 
+Name                            Stmts   Miss  Cover   Missing
+-------------------------------------------------------------
+app/code/executor/__init__.py       0      0   100%
+app/code/executor/dice.py          15      0   100%
+tests/test_dice.py                 33      0   100%
+-------------------------------------------------------------
+TOTAL                              48      0   100%
+``` 
