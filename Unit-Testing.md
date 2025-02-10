@@ -1,5 +1,28 @@
 MeshFL includes a suite of unit tests to ensure the code remains stable. We use pytest as the main testing framework.
 
+``` 
+MeshFL/
+  ├─ app/
+  │   └─ code/
+  │       └─ executor/
+  │           ├─ meshnet_executor.py
+  │           ├─ meshnet.py
+  │           ├─ loader.py
+  │           ├─ dist.py
+  │           ├─ dice.py
+  │           └─ paths.py
+  ├─ tests/
+  │   ├─ test_meshnet_executor.py
+  │   ├─ test_meshnet.py
+  │   ├─ test_loader.py
+  │   ├─ test_dist.py
+  │   ├─ test_dice.py
+  │   └─ test_paths.py
+  ├─ requirements.txt
+  └─ ...
+
+``` 
+
 ### Installation:
 
 ``` 
