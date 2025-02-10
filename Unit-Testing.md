@@ -5,12 +5,19 @@ MeshFL/
   ├─ app/
   │   └─ code/
   │       └─ executor/
-  │           ├─ meshnet_executor.py
-  │           ├─ meshnet.py
-  │           ├─ loader.py
-  │           ├─ dist.py
-  │           ├─ dice.py
-  │           └─ paths.py
+  │       |    ├─ meshnet_executor.py
+  │       |    ├─ meshnet.py
+  │       |    ├─ loader.py
+  │       |    ├─ dist.py
+  │       |    ├─ dice.py
+  │       |    └─ paths.py
+  |       |
+  │       └─ aggregator/
+  │       |    └─ gradient_aggregator.py
+  |       |
+  │       └─ workflow/
+  │           └─ gradient_aggregation_workflow.py
+  |
   ├─ tests/
   │   ├─ test_meshnet_executor.py
   │   ├─ test_meshnet.py
@@ -18,6 +25,9 @@ MeshFL/
   │   ├─ test_dist.py
   │   ├─ test_dice.py
   │   └─ test_paths.py
+  │   └─ test_gradient_aggregation_workflow.py
+  │   └─ test_gradient_aggregator.py
+  |   
   ├─ requirements.txt
   └─ ...
 
