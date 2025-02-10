@@ -36,8 +36,11 @@ tests/test_dice.py .....                                                 [100%]
 
 ### Optional - Test Coverage
 
-To see coverage reports, install the [coverage](https://pypi.org/project/coverage/) package and run:
-
+To see coverage reports, install the [coverage](https://pypi.org/project/coverage/) package:
+``` 
+pip install coverage
+``` 
+Then run:
 
 ``` 
 coverage run -m pytest
