@@ -45,11 +45,11 @@ py -3.10 -m venv .venv
 python --version
 ```
 
-If activation is blocked:
-```
+If activation is blocked with Windows, try this command first:
+```powershell
 Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 ```
-Then try again:
+Then activate again:
 ```
 .\.venv\Scripts\Activate.ps1
 ```
@@ -62,16 +62,33 @@ python --version
 ```
 
 #### Linux / macOS
-
 ```
 python3.10 -m venv .venv
 source .venv/bin/activate
 python --version
 ```
 
-### 4. Check for PyTorch with CUDA Support 
+### 4. Upgrade pip
+```
+python -m pip install --upgrade pip setuptools wheel
+```
 
-In the terminal, check if CUDA and torch is installed :
+### 5. Install Dependencies
+
+Install required packages:
+```
+pip install -r requirements.txt
+```
+
+Optional (for testing):
+
+```
+pip install -r requirements-dev.txt
+```
+
+### 6. Check for PyTorch with CUDA Support 
+
+In the terminal, check if CUDA and torch is installed:
 ```
 nvcc --version
 
@@ -81,29 +98,24 @@ python -c "import torch; print(torch.cuda.is_available())"
 This should return true. 
 
 
-### 5. Install nvflare
+### 7. Set Required Environment Variables
 
+#### Windows (PowerShell)
 ```
-pip install nvflare==2.4.0
+$env:PYTHONPATH = "$PWD\app\code"
 ```
-
-Recommended: 
+#### Windows (Command Prompt)
 ```
-pip install numpy==1.22.0
-
-pip install pandas==2.0.3
+set PYTHONPATH=%cd%\app\code
 ```
-
-### 5. Set Required Environment Variables
-
+#### Linux / macOS
 ```
-export PYTHONPATH=$PYTHONPATH:[path to this dir]/app/code/
+export PYTHONPATH=$PYTHONPATH:$(pwd)/app/code
 
-export NVFLARE_POC_WORKSPACE=[path to this dir]/poc-workspace/
+export NVFLARE_POC_WORKSPACE=$(pwd)/poc-workspace/
 ```
 
-
-### 6. Run nvflare simulator
+### 8. Run nvflare simulator
 ```
 nvflare simulator -c site1,site2 ./jobs/job
 ```
