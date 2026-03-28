@@ -53,7 +53,7 @@ If skipped, dataset files may not download correctly.
 ### 3. Create Python Environment (Recommended)
 
 #### Important:
-Use Python 3.8, 3.9 (Recommended), or 3.10 (NVFlare 2.4.0 is not compatible with Python 3.11+)
+> Use Python 3.8–3.10 (Python 3.9 recommended), NVFlare 2.4.0 is not compatible with Python 3.11+
 
 
 #### Linux / macOS (or WSL)
