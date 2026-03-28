@@ -81,6 +81,14 @@ Optional (for development/testing):
 pip install -r requirements-dev.txt
 ```
 
+#### 5.1 Verify Installation (Recommended)
+
+```
+python -c "import torch; import nibabel; import pandas; import nvflare; print('All imports successful')"
+```
+> Note:
+> If nvflare fails to import on OS, ensure you are using Linux (Verified), macOS, or WSL.
+
 ### 6. Check for PyTorch with CUDA Support 
 
 In the terminal, check if CUDA and torch is installed:
@@ -98,7 +106,7 @@ This should return true.
 
 ### 7. Set Required Environment Variables
 
-#### Linux / macOS
+#### Linux / macOS (or WSL)
 ```
 export PYTHONPATH=$PYTHONPATH:$(pwd)/app/code
 export NVFLARE_POC_WORKSPACE=$(pwd)/poc-workspace
