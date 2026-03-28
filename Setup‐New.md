@@ -32,10 +32,44 @@ git lfs pull
 ```
 If skipped, dataset files may not download correctly.
 
+### 3. Create Python Environment (Recommended)
 
+#### Important:
+Use Python 3.10 (NVFlare 2.4.0 may not work with Python 3.10+)
 
+#### Windows (PowerShell)
 
-### 3. Check for PyTorch with CUDA Support 
+```
+py -3.10 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python --version
+```
+
+If activation is blocked:
+```
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+```
+Then try again:
+```
+.\.venv\Scripts\Activate.ps1
+```
+
+####  Windows (Command Prompt)
+```
+py -3.10 -m venv .venv
+.venv\Scripts\activate
+python --version
+```
+
+#### Linux / macOS
+
+```
+python3.10 -m venv .venv
+source .venv/bin/activate
+python --version
+```
+
+### 4. Check for PyTorch with CUDA Support 
 
 In the terminal, check if CUDA and torch is installed :
 ```
@@ -47,7 +81,7 @@ python -c "import torch; print(torch.cuda.is_available())"
 This should return true. 
 
 
-### 4. Install nvflare
+### 5. Install nvflare
 
 ```
 pip install nvflare==2.4.0
