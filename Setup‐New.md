@@ -1,5 +1,23 @@
 ## Getting Started
 
+### Supported Operating Systems
+
+MeshFL relies on NVFlare, which requires a Unix-based environment.
+
+#### Supported:
+- Linux (recommended)
+- macOS
+- Windows via WSL (Windows Subsystem for Linux)
+
+#### Not supported:
+- Native Windows Python environment
+
+> Note:
+> Running MeshFL directly in Windows (PowerShell or Command Prompt) is not supported due to NVFlare dependencies (e.g., the `resource` module, which is Unix-only).
+
+If you are using Windows, please install WSL:
+https://learn.microsoft.com/en-us/windows/wsl/install
+
 ### 1. Clone the Repository
 
 First, clone the repository from GitHub or the relevant location to your machine:
@@ -19,10 +37,8 @@ If Git LFS is installed, files will be downloaded automatically during `git clon
 If not installed, some files will appear as small pointer files instead of actual data.
 
 Install Git LFS from this link:
-
-```
 https://git-lfs.github.com/
-```
+
 
 Then run:
 
