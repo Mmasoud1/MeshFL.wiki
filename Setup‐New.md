@@ -134,7 +134,7 @@ export NVFLARE_POC_WORKSPACE=$(pwd)/poc-workspace
 
 ### 8. Run nvflare simulator
 ```
-nvflare simulator -c site1,site2 ./jobs/job
+nvflare simulator -c site-1,site-2 ./jobs/job
 ```
 <br>
 <br>
