@@ -102,17 +102,18 @@ This should return true.
 
 #### Windows (PowerShell)
 ```
-$env:PYTHONPATH = "$PWD\app\code"
+$env:PYTHONPATH = "$env:PYTHONPATH;$PWD\app\code"
+$env:NVFLARE_POC_WORKSPACE = "$PWD\poc-workspace"
 ```
 #### Windows (Command Prompt)
 ```
-set PYTHONPATH=%cd%\app\code
+set PYTHONPATH=%PYTHONPATH%;%cd%\app\code
+set NVFLARE_POC_WORKSPACE=%cd%\poc-workspace
 ```
 #### Linux / macOS
 ```
 export PYTHONPATH=$PYTHONPATH:$(pwd)/app/code
-
-export NVFLARE_POC_WORKSPACE=$(pwd)/poc-workspace/
+export NVFLARE_POC_WORKSPACE=$(pwd)/poc-workspace
 ```
 
 ### 8. Run nvflare simulator
