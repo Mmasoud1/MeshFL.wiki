@@ -4,4 +4,4 @@
 
 **NVFlare** 2.4.0 or later
 
-**Memory:** System memory of 16 GB or higher is recommended.
+**Memory:** System memory of 32 GB or higher is recommended.
