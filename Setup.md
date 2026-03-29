@@ -118,6 +118,15 @@ export NVFLARE_POC_WORKSPACE=$(pwd)/poc-workspace
 ```
 nvflare simulator -c site-1,site-2 ./jobs/job
 ```
+OR
+```
+nvflare simulator -w ./simulator_workspace -n 2 -t 2 ./jobs/job
+```
+> where:
+> n 2 → create 2 clients automatically, 
+> t 2 → use 2 threads, 
+> w → workspace path
+
 <br>
 <br>
 <br>
