@@ -132,3 +132,10 @@ nvflare simulator -w ./simulator_workspace -n 2 -t 2 ./jobs/job
 <br>
 <br>
 
+> #### Resource note:
+
+> The full MeshFL simulation with 256×256×256 MRI volumes is memory-intensive.
+
+> On laptops or low-memory machines, the simulator may terminate due to insufficient RAM/VRAM, especially when running multiple clients in parallel.
+
+> For reliable execution, a GPU-enabled workstation with large memory or cluster environment is recommended.
