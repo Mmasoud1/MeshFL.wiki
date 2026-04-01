@@ -149,9 +149,8 @@ simulator_workspace/simulate_job/
 * app_site-*/meshnet_executor.log → training logs
 * test_output/.../model_epoch_X.pth → saved models
 <br>
-<br>
 
-> #### Resource note:
+### Resource note:
 
 > The full MeshFL simulation with 256×256×256 MRI volumes is memory-intensive.
 
@@ -159,7 +158,7 @@ simulator_workspace/simulate_job/
 
 > For reliable execution, a GPU-enabled workstation with large memory or cluster environment is recommended.
 <br>
-<br>
+
 #### Optional GPU Memory Configuration
 
 In some environments (e.g., Colab or limited GPU memory), PyTorch may raise CUDA out-of-memory errors due to memory fragmentation.
