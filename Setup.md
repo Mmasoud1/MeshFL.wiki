@@ -127,6 +127,27 @@ nvflare simulator -w ./simulator_workspace -n 2 -t 2 ./jobs/job
 > t 2 → use 2 threads, 
 > w → workspace path
 
+
+#### 8.1 Expected Output
+
+After running, you should see:
+
+* Training logs printed in the console
+* Logs saved per site
+* Model checkpoints generated
+
+Example output:
+```
+Epoch [10/350], Train Loss: 0.4622, Val Loss: 0.4067, Train Dice: 0.6532, Val Dice: 0.6398
+```
+#### 8.2 Where Results Are Stored
+```
+simulator_workspace/simulate_job/
+```
+**Key files:**
+
+* app_site-*/meshnet_executor.log → training logs
+* test_output/.../model_epoch_X.pth → saved models
 <br>
 <br>
 <br>
