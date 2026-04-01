@@ -111,6 +111,6 @@ train_and_get_gradients called
 ```
 These indicate:
 
-Server aggregation has completed
-Gradients are applied locally
-A new training round begins
+* Server aggregation has completed
+* Gradients are applied locally
+* A new training round begins
