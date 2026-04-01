@@ -150,8 +150,6 @@ simulator_workspace/simulate_job/
 * test_output/.../model_epoch_X.pth → saved models
 <br>
 <br>
-<br>
-<br>
 
 > #### Resource note:
 
@@ -160,3 +158,13 @@ simulator_workspace/simulate_job/
 > On laptops or low-memory machines, the simulator may terminate due to insufficient RAM/VRAM, especially when running multiple clients in parallel.
 
 > For reliable execution, a GPU-enabled workstation with large memory or cluster environment is recommended.
+<br>
+<br>
+#### Optional GPU Memory Configuration
+
+In some environments (e.g., Colab or limited GPU memory), PyTorch may raise CUDA out-of-memory errors due to memory fragmentation.
+
+MeshFL supports an optional setting to improve memory handling:
+
+```bash
+export MESHFL_EXPANDABLE_SEGMENTS=1
