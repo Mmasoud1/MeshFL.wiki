@@ -1,7 +1,9 @@
-**Python** 3.8+
+## Recommend Hardware: 
 
-**CUDA**-enabled GPU (e.g., NVIDIA RTX series)
-
-**NVFlare** 2.4.0 or later
+**CUDA**-enabled GPU (e.g., NVIDIA RTX series) or Colab-A100
 
 **Memory:** System memory of 32 GB or higher is recommended.
+
+## OS
+
+** Linux/Unix ** 
