@@ -35,7 +35,7 @@ MeshFL/
 
 ### Installation:
 
-After setting up a Python 3.8–3.10 environment and installing the dependencies from requirements.txt (as described in the Setup page), install pytest:
+After setting up a Python 3.8–3.10 environment and installing the dependencies from requirements.txt (as described in the [Setup](https://github.com/Mmasoud1/MeshFL/wiki/Setup) page), install pytest:
 ``` 
 pip install pytest
 ```
