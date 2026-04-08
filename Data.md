@@ -1,0 +1,80 @@
+MeshFL is demonstrated using the **Mindboggle dataset** (Klein & Tourville, 2012), consisting of 3D brain MRI volumes for gray matter (GM) and white matter (WM) segmentation.
+
+A subset of **15 MRI samples** is used for reproducibility and fast experimentation.
+
+---
+
+## Database Format
+
+MeshFL uses a **SQLite database (`mindboggle.db`)** to store the dataset.
+
+Unlike traditional pipelines that store file paths, MeshFL stores the data **directly inside the database as binary objects (BLOBs)**.
+
+---
+
+## Database Structure
+
+The dataset is stored in a single table:
+
+### Table: `mindboggle101`
+
+| Column      | Type   | Description |
+|------------|--------|------------|
+| ID         | INTEGER | Sample identifier |
+| Image      | BLOB    | 3D MRI volume |
+| Label      | BLOB    | Segmentation labels |
+| GWlabels   | BLOB    | Gray/White matter labels |
+| ANAlabels  | BLOB    | Additional anatomical labels |
+
+Total samples: **15**
+
+---
+
+## Multi-Site Dataset Organization
+
+MeshFL simulates decentralized training using **separate databases per site**:
+
+```
+test_data/site-1/mindboggle.db
+test_data/site-2/mindboggle.db
+```
+
+- Each site accesses only its **local database**
+- No raw data is shared across sites
+- Only gradients are exchanged during training
+
+---
+
+## Data Loading in MeshFL
+
+The dataset is accessed via the `Scanloader`, which:
+
+- Reads BLOB data from the database
+- Converts it into tensors
+- Feeds it into the MeshNet model
+
+This design removes dependency on external file paths and simplifies deployment.
+
+---
+
+## Label Processing
+
+Ground truth labels are initially stored in normalized form:
+
+- `[0.0, 0.5, 1.0]`
+
+Before training, they are converted to class indices:
+
+```python
+labels = (labels * 2).round().long()
+```
+
+**Final classes:**
+
+0: Background
+
+1: Gray Matter
+
+2: White Matter
+
+This ensures compatibility with CrossEntropyLoss.
