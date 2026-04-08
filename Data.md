@@ -78,3 +78,15 @@ labels = (labels * 2).round().long()
 2: White Matter
 
 This ensures compatibility with CrossEntropyLoss.
+
+
+## Data Access
+
+The dataset used in the examples is provided via **Git LFS**.
+
+### To download:
+
+```
+git lfs install
+git lfs pull
+```
