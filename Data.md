@@ -79,6 +79,7 @@ labels = (labels * 2).round().long()
 
 This ensures compatibility with CrossEntropyLoss.
 
+---
 
 ## Data Access
 
@@ -90,3 +91,14 @@ The dataset used in the examples is provided via **Git LFS**.
 git lfs install
 git lfs pull
 ```
+---
+
+## Extending the Dataset
+
+MeshFL can be adapted to new datasets by:
+
+- Creating a SQLite database with the same schema
+- Inserting MRI volumes and labels as BLOBs
+- Updating or extending site-specific databases
+
+This database-driven design enables flexible dataset integration without modifying the core training code.
