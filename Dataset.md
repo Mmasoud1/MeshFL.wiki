@@ -45,10 +45,10 @@ The dataset used in the examples is provided via **Git LFS**.
 
 ### To download:
 
-```bash
+```
 git lfs install
 git lfs pull
-
+```
 
 ## Implementation Notes
 
