@@ -130,4 +130,7 @@ This database-driven design enables flexible dataset integration without modifyi
 
 MeshFL can be adapted to custom MRI datasets by converting raw NIfTI images and their corresponding label volumes into a SQLite database that follows the same schema as the demo dataset. This allows users to preserve the existing MeshFL training pipeline while replacing the underlying data.
 
+For the MeshFL dataset creation, see [MeshFL_dataset_create.ipynb](https://github.com/Mmasoud1/MeshFL/blob/main/Examples/dataset_create/MeshFL_dataset_create.ipynb) and [Colab version](https://colab.research.google.com/drive/1a919qB1G9jfoIeEBOqUhmimmeZuqyJ_M?usp=sharing).
+
+
 ---
