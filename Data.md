@@ -30,6 +30,17 @@ The dataset is stored in a single table:
 
 Total samples: **15**
 
+The dataset schema includes multiple label columns:
+
+- `GWlabels`: Gray/white matter segmentation (used in MeshFL training)
+- `Label`: Reserved for alternative label definitions
+- `ANAlabels`: Anatomical labels for extended segmentation tasks
+
+Currently, MeshFL uses only the `GWlabels` column for training:
+
+```python
+SELECT Image, GWlabels FROM mindboggle101
+```
 ---
 
 ## Multi-Site Dataset Organization
