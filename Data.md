@@ -111,3 +111,9 @@ MeshFL can be adapted to new datasets by:
 - Updating or extending site-specific databases
 
 This database-driven design enables flexible dataset integration without modifying the core training code.
+
+
+
+MeshFL can be adapted to custom MRI datasets by converting raw NIfTI images and their corresponding label volumes into a SQLite database that follows the same schema as the demo dataset. This allows users to preserve the existing MeshFL training pipeline while replacing the underlying data.
+
+---
