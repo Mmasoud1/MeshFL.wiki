@@ -91,6 +91,13 @@ The dataset used in the examples is provided via **Git LFS**.
 git lfs install
 git lfs pull
 ```
+
+## Example Sample Visualization
+
+The figure below shows one MRI sample retrieved directly from the site database, together with its associated gray/white matter ground-truth label.
+
+![Dataset sample overlay](https://github.com/Mmasoud1/MeshFL/blob/main/Examples/dataset_read/figures/dataset_sample_overlay.png)
+
 ---
 
 ## Extending the Dataset
