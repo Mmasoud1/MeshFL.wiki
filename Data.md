@@ -2,6 +2,8 @@ MeshFL is demonstrated using the **Mindboggle dataset** (Klein & Tourville, 2012
 
 A subset of **15 MRI samples** is used for reproducibility and fast experimentation.
 
+For the dataset structure and sample inspection, see [MeshFL_dataset_read.ipynb](https://github.com/Mmasoud1/MeshFL/blob/main/Examples/dataset_read/MeshFL_dataset_read.ipynb) and [Colab version](https://colab.research.google.com/drive/181xz8J3vZHupZC8og2ZYcauxfLZYYiNR?usp=sharing).
+
 ---
 
 ## Database Format
