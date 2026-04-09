@@ -41,6 +41,9 @@ Currently, MeshFL uses only the `GWlabels` column for training:
 ```python
 SELECT Image, GWlabels FROM mindboggle101
 ```
+
+The additional label columns are included to support future extensions such as multi-class segmentation or alternative labeling schemes.
+
 ---
 
 ## Multi-Site Dataset Organization
