@@ -103,6 +103,7 @@ This should return true.
 > Note:
 > CUDA is highly recommended. MeshFL can run on CPU but will be slow without CUDA and GPU. 
 
+> Some newer NVIDIA GPUs may require a newer PyTorch/CUDA build than the pinned version in `requirements.txt` (e.g., PyTorch 2.8.0 + CUDA 12.8).
 
 ### 7. Set Required Environment Variables
 
